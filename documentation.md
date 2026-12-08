@@ -41,7 +41,7 @@ Website dibangun dengan pendekatan **Vanilla Web Standards** yang ringan, cepat 
 
 ## 2. Latar Belakang & Tujuan
 ### Latar Belakang
-Politeknik Negeri Jember memiliki unit Teaching Factory yang memadukan proses pembelajaran mahasiswa vokasi dengan ekosistem bisnis nyata di bidang bakery dan coffee shop. Namun, promosi dan etalase digital produk masih terbatas. Diperlukan kehadiran web yang merepresentasikan mutu produk bakery rumahan bercita rasa premium.
+Politeknik Negeri Jember memiliki unit Teaching Factory yang memadukan proses pembelajaran mahasiswa vokasi dengan ekosistem bisnis nyata di bidang bakery dan coffee shop. Namun, promosi dan etalase digital produk masih terbatas. 
 
 ### Tujuan
 1. **Representasi Digital:** Menyediakan wadah informasi terpusat mengenai produk dan lokasi TEFA.
